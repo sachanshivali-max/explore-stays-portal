@@ -16,7 +16,7 @@
   "dependencies": {
     "@maptiler/client": "^3.0.2",
     "@maptiler/geocoding-control": "^3.0.0",
-    "maplibre-gl": "^4.7.1",
+    "maplibre-gl": "^5.24.0",
     "cloudinary": "^2.10.0",
     "connect-flash": "^0.1.1",
     "connect-mongo": "^6.0.0",
